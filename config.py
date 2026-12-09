@@ -135,6 +135,7 @@ DEFAULT_CONFIG = {
         {"url": "https://bestcf.tools12345.com/wetest/ipv4.txt"},
         {"url": "https://bestcf.tools12345.com/xinyitang3/ipv4.txt"},
         {"url": "https://bestcf.tools12345.com/zhixuanwang/ipv4-onlyip.txt"},
+		{"url": "https://zoroaaa.github.io/cf-bestip/ip_all.txt"},
         {"url": "https://cf.junzhen.qzz.io/best_ips.txt"},
         {"url": "https://cf.junzhen.qzz.io/best_ips_bj.txt"},
 		{"url": "https://cdn.jsdelivr.net/gh/svip-s/cloudflare_ip@main/full_ips.txt",
