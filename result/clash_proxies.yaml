@@ -1,37 +1,93 @@
 # CF 优选 IP 代理骨架（server 已填筛选结果，password 请自行填写）
 # 用法：把 proxies 段复制进 Clash 配置；协议可用 trojan/vmess/ss
 proxies:
-  - name: "CF-129.146.201.236:443"
+  - name: "CF-190.93.245.220:443"
     type: trojan
-    server: 129.146.201.236
+    server: 190.93.245.220
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-129.153.74.231:443"
+  - name: "CF-198.41.208.205:443"
     type: trojan
-    server: 129.153.74.231
+    server: 198.41.208.205
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-141.148.187.195:443"
+  - name: "CF-198.41.223.21:443"
     type: trojan
-    server: 141.148.187.195
+    server: 198.41.223.21
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-129.153.70.191:8443"
+  - name: "CF-172.64.229.147:443"
     type: trojan
-    server: 129.153.70.191
-    port: 8443
+    server: 172.64.229.147
+    port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-188.114.99.173:443"
+  - name: "CF-172.64.229.123:443"
     type: trojan
-    server: 188.114.99.173
+    server: 172.64.229.123
+    port: 443
+    password: "YOUR_PASSWORD"
+    sni: www.cloudflare.com
+    skip-cert-verify: true
+  - name: "CF-108.162.198.51:443"
+    type: trojan
+    server: 108.162.198.51
+    port: 443
+    password: "YOUR_PASSWORD"
+    sni: www.cloudflare.com
+    skip-cert-verify: true
+  - name: "CF-188.114.97.193:443"
+    type: trojan
+    server: 188.114.97.193
+    port: 443
+    password: "YOUR_PASSWORD"
+    sni: www.cloudflare.com
+    skip-cert-verify: true
+  - name: "CF-104.17.183.146:443"
+    type: trojan
+    server: 104.17.183.146
+    port: 443
+    password: "YOUR_PASSWORD"
+    sni: www.cloudflare.com
+    skip-cert-verify: true
+  - name: "CF-104.17.60.15:2096"
+    type: trojan
+    server: 104.17.60.15
+    port: 2096
+    password: "YOUR_PASSWORD"
+    sni: www.cloudflare.com
+    skip-cert-verify: true
+  - name: "CF-104.17.125.17:2083"
+    type: trojan
+    server: 104.17.125.17
+    port: 2083
+    password: "YOUR_PASSWORD"
+    sni: www.cloudflare.com
+    skip-cert-verify: true
+  - name: "CF-172.65.225.120:443"
+    type: trojan
+    server: 172.65.225.120
+    port: 443
+    password: "YOUR_PASSWORD"
+    sni: www.cloudflare.com
+    skip-cert-verify: true
+  - name: "CF-172.65.251.247:443"
+    type: trojan
+    server: 172.65.251.247
+    port: 443
+    password: "YOUR_PASSWORD"
+    sni: www.cloudflare.com
+    skip-cert-verify: true
+  - name: "CF-190.93.245.169:443"
+    type: trojan
+    server: 190.93.245.169
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
@@ -43,310 +99,254 @@ proxies:
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-104.21.63.26:443"
+  - name: "CF-188.114.97.197:443"
     type: trojan
-    server: 104.21.63.26
+    server: 188.114.97.197
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-190.93.245.61:443"
+  - name: "CF-198.41.195.111:443"
     type: trojan
-    server: 190.93.245.61
+    server: 198.41.195.111
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-162.159.240.33:443"
+  - name: "CF-172.64.156.250:443"
     type: trojan
-    server: 162.159.240.33
+    server: 172.64.156.250
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-188.114.97.92:443"
+  - name: "CF-172.64.147.14:443"
     type: trojan
-    server: 188.114.97.92
+    server: 172.64.147.14
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-188.114.99.62:443"
+  - name: "CF-172.66.150.142:443"
     type: trojan
-    server: 188.114.99.62
+    server: 172.66.150.142
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-198.41.206.243:443"
+  - name: "CF-172.67.64.53:443"
     type: trojan
-    server: 198.41.206.243
+    server: 172.67.64.53
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-190.93.245.22:443"
+  - name: "CF-172.67.139.137:443"
     type: trojan
-    server: 190.93.245.22
+    server: 172.67.139.137
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-188.114.97.79:443"
+  - name: "CF-172.64.145.30:443"
     type: trojan
-    server: 188.114.97.79
+    server: 172.64.145.30
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-188.114.98.71:443"
+  - name: "CF-104.17.135.163:443"
     type: trojan
-    server: 188.114.98.71
+    server: 104.17.135.163
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-162.159.90.232:443"
+  - name: "CF-162.159.0.7:443"
     type: trojan
-    server: 162.159.90.232
+    server: 162.159.0.7
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-172.64.32.8:443"
+  - name: "CF-162.159.24.231:443"
     type: trojan
-    server: 172.64.32.8
+    server: 162.159.24.231
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-173.245.58.176:443"
+  - name: "CF-172.67.120.234:443"
     type: trojan
-    server: 173.245.58.176
+    server: 172.67.120.234
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-162.159.135.153:443"
+  - name: "CF-172.64.229.229:443"
     type: trojan
-    server: 162.159.135.153
+    server: 172.64.229.229
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-173.245.58.144:443"
+  - name: "CF-188.114.98.60:443"
     type: trojan
-    server: 173.245.58.144
+    server: 188.114.98.60
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-173.245.49.17:443"
+  - name: "CF-108.162.192.71:443"
     type: trojan
-    server: 173.245.49.17
+    server: 108.162.192.71
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-198.41.192.210:443"
+  - name: "CF-188.114.99.197:443"
     type: trojan
-    server: 198.41.192.210
+    server: 188.114.99.197
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-107.172.233.219:8443"
+  - name: "CF-198.41.193.221:443"
     type: trojan
-    server: 107.172.233.219
-    port: 8443
-    password: "YOUR_PASSWORD"
-    sni: www.cloudflare.com
-    skip-cert-verify: true
-  - name: "CF-190.93.247.9:443"
-    type: trojan
-    server: 190.93.247.9
+    server: 198.41.193.221
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-190.93.245.191:443"
+  - name: "CF-198.41.192.193:443"
     type: trojan
-    server: 190.93.245.191
+    server: 198.41.192.193
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-190.93.244.188:443"
+  - name: "CF-162.159.84.224:443"
     type: trojan
-    server: 190.93.244.188
+    server: 162.159.84.224
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-190.93.245.78:443"
+  - name: "CF-162.159.141.172:443"
     type: trojan
-    server: 190.93.245.78
+    server: 162.159.141.172
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-190.93.244.190:443"
+  - name: "CF-162.159.14.121:443"
     type: trojan
-    server: 190.93.244.190
+    server: 162.159.14.121
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-190.93.246.157:443"
+  - name: "CF-104.16.144.30:443"
     type: trojan
-    server: 190.93.246.157
+    server: 104.16.144.30
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-190.93.247.114:443"
+  - name: "CF-104.17.17.25:443"
     type: trojan
-    server: 190.93.247.114
+    server: 104.17.17.25
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-188.114.98.181:443"
+  - name: "CF-104.19.214.13:443"
     type: trojan
-    server: 188.114.98.181
+    server: 104.19.214.13
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-162.159.58.252:443"
+  - name: "CF-104.17.179.49:2083"
     type: trojan
-    server: 162.159.58.252
+    server: 104.17.179.49
+    port: 2083
+    password: "YOUR_PASSWORD"
+    sni: www.cloudflare.com
+    skip-cert-verify: true
+  - name: "CF-190.93.246.70:443"
+    type: trojan
+    server: 190.93.246.70
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-104.21.25.149:443"
+  - name: "CF-198.41.216.20:443"
     type: trojan
-    server: 104.21.25.149
+    server: 198.41.216.20
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-104.24.24.163:443"
+  - name: "CF-162.159.11.226:443"
     type: trojan
-    server: 104.24.24.163
+    server: 162.159.11.226
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-104.24.166.103:443"
+  - name: "CF-104.19.168.69:443"
     type: trojan
-    server: 104.24.166.103
+    server: 104.19.168.69
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-172.64.43.143:443"
+  - name: "CF-104.16.121.135:443"
     type: trojan
-    server: 172.64.43.143
+    server: 104.16.121.135
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-172.64.75.216:443"
+  - name: "CF-104.16.163.14:443"
     type: trojan
-    server: 172.64.75.216
+    server: 104.16.163.14
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-172.64.149.255:443"
+  - name: "CF-104.16.95.250:443"
     type: trojan
-    server: 172.64.149.255
+    server: 104.16.95.250
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-172.64.156.2:443"
+  - name: "CF-172.64.155.225:443"
     type: trojan
-    server: 172.64.156.2
+    server: 172.64.155.225
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-172.64.148.236:443"
+  - name: "CF-172.65.44.245:443"
     type: trojan
-    server: 172.64.148.236
+    server: 172.65.44.245
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-104.18.34.14:443"
+  - name: "CF-172.65.47.79:443"
     type: trojan
-    server: 104.18.34.14
+    server: 172.65.47.79
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
     skip-cert-verify: true
-  - name: "CF-104.18.38.149:443"
+  - name: "CF-172.65.40.148:443"
     type: trojan
-    server: 104.18.38.149
-    port: 443
-    password: "YOUR_PASSWORD"
-    sni: www.cloudflare.com
-    skip-cert-verify: true
-  - name: "CF-172.64.229.208:443"
-    type: trojan
-    server: 172.64.229.208
-    port: 443
-    password: "YOUR_PASSWORD"
-    sni: www.cloudflare.com
-    skip-cert-verify: true
-  - name: "CF-173.245.58.1:443"
-    type: trojan
-    server: 173.245.58.1
-    port: 443
-    password: "YOUR_PASSWORD"
-    sni: www.cloudflare.com
-    skip-cert-verify: true
-  - name: "CF-141.101.122.115:443"
-    type: trojan
-    server: 141.101.122.115
-    port: 443
-    password: "YOUR_PASSWORD"
-    sni: www.cloudflare.com
-    skip-cert-verify: true
-  - name: "CF-108.162.194.146:443"
-    type: trojan
-    server: 108.162.194.146
-    port: 443
-    password: "YOUR_PASSWORD"
-    sni: www.cloudflare.com
-    skip-cert-verify: true
-  - name: "CF-172.65.43.173:443"
-    type: trojan
-    server: 172.65.43.173
-    port: 443
-    password: "YOUR_PASSWORD"
-    sni: www.cloudflare.com
-    skip-cert-verify: true
-  - name: "CF-172.65.36.157:443"
-    type: trojan
-    server: 172.65.36.157
-    port: 443
-    password: "YOUR_PASSWORD"
-    sni: www.cloudflare.com
-    skip-cert-verify: true
-  - name: "CF-172.65.234.118:443"
-    type: trojan
-    server: 172.65.234.118
-    port: 443
-    password: "YOUR_PASSWORD"
-    sni: www.cloudflare.com
-    skip-cert-verify: true
-  - name: "CF-172.65.189.119:443"
-    type: trojan
-    server: 172.65.189.119
+    server: 172.65.40.148
     port: 443
     password: "YOUR_PASSWORD"
     sni: www.cloudflare.com
