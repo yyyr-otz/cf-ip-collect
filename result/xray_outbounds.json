@@ -1,12 +1,12 @@
 {
   "outbounds": [
     {
-      "tag": "CF-190.93.245.220:443",
+      "tag": "CF-104.18.35.109:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "190.93.245.220",
+            "address": "104.18.35.109",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -23,12 +23,12 @@
       }
     },
     {
-      "tag": "CF-198.41.208.205:443",
+      "tag": "CF-103.31.4.149:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "198.41.208.205",
+            "address": "103.31.4.149",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -45,12 +45,12 @@
       }
     },
     {
-      "tag": "CF-198.41.223.21:443",
+      "tag": "CF-141.101.115.152:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "198.41.223.21",
+            "address": "141.101.115.152",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -67,12 +67,12 @@
       }
     },
     {
-      "tag": "CF-172.64.229.147:443",
+      "tag": "CF-104.16.84.168:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.64.229.147",
+            "address": "104.16.84.168",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -89,12 +89,12 @@
       }
     },
     {
-      "tag": "CF-172.64.229.123:443",
+      "tag": "CF-172.64.151.187:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.64.229.123",
+            "address": "172.64.151.187",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -111,12 +111,12 @@
       }
     },
     {
-      "tag": "CF-108.162.198.51:443",
+      "tag": "CF-104.16.141.57:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "108.162.198.51",
+            "address": "104.16.141.57",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -133,12 +133,12 @@
       }
     },
     {
-      "tag": "CF-188.114.97.193:443",
+      "tag": "CF-104.16.153.79:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "188.114.97.193",
+            "address": "104.16.153.79",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -155,12 +155,12 @@
       }
     },
     {
-      "tag": "CF-104.17.183.146:443",
+      "tag": "CF-104.16.243.17:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "104.17.183.146",
+            "address": "104.16.243.17",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -177,56 +177,12 @@
       }
     },
     {
-      "tag": "CF-104.17.60.15:2096",
+      "tag": "CF-172.64.150.128:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "104.17.60.15",
-            "port": 2096,
-            "password": "YOUR_PASSWORD",
-            "level": 1
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "www.cloudflare.com",
-          "allowInsecure": true
-        }
-      }
-    },
-    {
-      "tag": "CF-104.17.125.17:2083",
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
-            "address": "104.17.125.17",
-            "port": 2083,
-            "password": "YOUR_PASSWORD",
-            "level": 1
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "www.cloudflare.com",
-          "allowInsecure": true
-        }
-      }
-    },
-    {
-      "tag": "CF-172.65.225.120:443",
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
-            "address": "172.65.225.120",
+            "address": "172.64.150.128",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -243,12 +199,12 @@
       }
     },
     {
-      "tag": "CF-172.65.251.247:443",
+      "tag": "CF-162.159.48.213:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.65.251.247",
+            "address": "162.159.48.213",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -265,12 +221,12 @@
       }
     },
     {
-      "tag": "CF-190.93.245.169:443",
+      "tag": "CF-190.93.247.128:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "190.93.245.169",
+            "address": "190.93.247.128",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -287,12 +243,12 @@
       }
     },
     {
-      "tag": "CF-188.114.97.77:443",
+      "tag": "CF-188.114.99.238:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "188.114.97.77",
+            "address": "188.114.99.238",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -309,12 +265,12 @@
       }
     },
     {
-      "tag": "CF-188.114.97.197:443",
+      "tag": "CF-103.31.4.223:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "188.114.97.197",
+            "address": "103.31.4.223",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -331,12 +287,12 @@
       }
     },
     {
-      "tag": "CF-198.41.195.111:443",
+      "tag": "CF-190.93.247.131:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "198.41.195.111",
+            "address": "190.93.247.131",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -353,12 +309,12 @@
       }
     },
     {
-      "tag": "CF-172.64.156.250:443",
+      "tag": "CF-162.159.158.144:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.64.156.250",
+            "address": "162.159.158.144",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -375,12 +331,12 @@
       }
     },
     {
-      "tag": "CF-172.64.147.14:443",
+      "tag": "CF-173.245.49.249:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.64.147.14",
+            "address": "173.245.49.249",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -397,12 +353,12 @@
       }
     },
     {
-      "tag": "CF-172.66.150.142:443",
+      "tag": "CF-103.31.4.68:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.66.150.142",
+            "address": "103.31.4.68",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -419,12 +375,12 @@
       }
     },
     {
-      "tag": "CF-172.67.64.53:443",
+      "tag": "CF-103.31.4.203:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.67.64.53",
+            "address": "103.31.4.203",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -441,12 +397,12 @@
       }
     },
     {
-      "tag": "CF-172.67.139.137:443",
+      "tag": "CF-103.31.4.255:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.67.139.137",
+            "address": "103.31.4.255",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -463,12 +419,12 @@
       }
     },
     {
-      "tag": "CF-172.64.145.30:443",
+      "tag": "CF-103.31.4.232:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.64.145.30",
+            "address": "103.31.4.232",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -485,12 +441,232 @@
       }
     },
     {
-      "tag": "CF-104.17.135.163:443",
+      "tag": "CF-103.31.4.5:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "104.17.135.163",
+            "address": "103.31.4.5",
+            "port": 443,
+            "password": "YOUR_PASSWORD",
+            "level": 1
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "allowInsecure": true
+        }
+      }
+    },
+    {
+      "tag": "CF-190.93.246.0:443",
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "190.93.246.0",
+            "port": 443,
+            "password": "YOUR_PASSWORD",
+            "level": 1
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "allowInsecure": true
+        }
+      }
+    },
+    {
+      "tag": "CF-188.114.98.121:443",
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "188.114.98.121",
+            "port": 443,
+            "password": "YOUR_PASSWORD",
+            "level": 1
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "allowInsecure": true
+        }
+      }
+    },
+    {
+      "tag": "CF-188.114.96.34:443",
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "188.114.96.34",
+            "port": 443,
+            "password": "YOUR_PASSWORD",
+            "level": 1
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "allowInsecure": true
+        }
+      }
+    },
+    {
+      "tag": "CF-188.114.96.244:443",
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "188.114.96.244",
+            "port": 443,
+            "password": "YOUR_PASSWORD",
+            "level": 1
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "allowInsecure": true
+        }
+      }
+    },
+    {
+      "tag": "CF-198.41.214.138:443",
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "198.41.214.138",
+            "port": 443,
+            "password": "YOUR_PASSWORD",
+            "level": 1
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "allowInsecure": true
+        }
+      }
+    },
+    {
+      "tag": "CF-198.41.202.93:443",
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "198.41.202.93",
+            "port": 443,
+            "password": "YOUR_PASSWORD",
+            "level": 1
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "allowInsecure": true
+        }
+      }
+    },
+    {
+      "tag": "CF-198.41.199.78:443",
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "198.41.199.78",
+            "port": 443,
+            "password": "YOUR_PASSWORD",
+            "level": 1
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "allowInsecure": true
+        }
+      }
+    },
+    {
+      "tag": "CF-104.16.0.5:443",
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "104.16.0.5",
+            "port": 443,
+            "password": "YOUR_PASSWORD",
+            "level": 1
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "allowInsecure": true
+        }
+      }
+    },
+    {
+      "tag": "CF-104.16.0.9:443",
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "104.16.0.9",
+            "port": 443,
+            "password": "YOUR_PASSWORD",
+            "level": 1
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.cloudflare.com",
+          "allowInsecure": true
+        }
+      }
+    },
+    {
+      "tag": "CF-162.159.0.1:443",
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "162.159.0.1",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -529,12 +705,12 @@
       }
     },
     {
-      "tag": "CF-162.159.24.231:443",
+      "tag": "CF-198.41.222.66:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "162.159.24.231",
+            "address": "198.41.222.66",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -551,12 +727,12 @@
       }
     },
     {
-      "tag": "CF-172.67.120.234:443",
+      "tag": "CF-104.18.45.214:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.67.120.234",
+            "address": "104.18.45.214",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -573,12 +749,12 @@
       }
     },
     {
-      "tag": "CF-172.64.229.229:443",
+      "tag": "CF-190.93.247.25:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "172.64.229.229",
+            "address": "190.93.247.25",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -595,12 +771,12 @@
       }
     },
     {
-      "tag": "CF-188.114.98.60:443",
+      "tag": "CF-188.114.97.117:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "188.114.98.60",
+            "address": "188.114.97.117",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -617,12 +793,12 @@
       }
     },
     {
-      "tag": "CF-108.162.192.71:443",
+      "tag": "CF-188.114.98.10:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "108.162.192.71",
+            "address": "188.114.98.10",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -639,12 +815,12 @@
       }
     },
     {
-      "tag": "CF-188.114.99.197:443",
+      "tag": "CF-188.114.97.0:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "188.114.99.197",
+            "address": "188.114.97.0",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -661,12 +837,12 @@
       }
     },
     {
-      "tag": "CF-198.41.193.221:443",
+      "tag": "CF-188.114.98.116:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "198.41.193.221",
+            "address": "188.114.98.116",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -683,12 +859,12 @@
       }
     },
     {
-      "tag": "CF-198.41.192.193:443",
+      "tag": "CF-198.41.217.93:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "198.41.192.193",
+            "address": "198.41.217.93",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -705,12 +881,12 @@
       }
     },
     {
-      "tag": "CF-162.159.84.224:443",
+      "tag": "CF-198.41.223.123:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "162.159.84.224",
+            "address": "198.41.223.123",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -727,12 +903,12 @@
       }
     },
     {
-      "tag": "CF-162.159.141.172:443",
+      "tag": "CF-103.31.4.170:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "162.159.141.172",
+            "address": "103.31.4.170",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -749,12 +925,12 @@
       }
     },
     {
-      "tag": "CF-162.159.14.121:443",
+      "tag": "CF-103.31.4.9:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "162.159.14.121",
+            "address": "103.31.4.9",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -771,12 +947,12 @@
       }
     },
     {
-      "tag": "CF-104.16.144.30:443",
+      "tag": "CF-190.93.244.131:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "104.16.144.30",
+            "address": "190.93.244.131",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -793,12 +969,12 @@
       }
     },
     {
-      "tag": "CF-104.17.17.25:443",
+      "tag": "CF-198.41.193.141:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "104.17.17.25",
+            "address": "198.41.193.141",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -815,12 +991,12 @@
       }
     },
     {
-      "tag": "CF-104.19.214.13:443",
+      "tag": "CF-172.65.228.191:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "104.19.214.13",
+            "address": "172.65.228.191",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -837,34 +1013,12 @@
       }
     },
     {
-      "tag": "CF-104.17.179.49:2083",
+      "tag": "CF-172.65.203.60:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "104.17.179.49",
-            "port": 2083,
-            "password": "YOUR_PASSWORD",
-            "level": 1
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "www.cloudflare.com",
-          "allowInsecure": true
-        }
-      }
-    },
-    {
-      "tag": "CF-190.93.246.70:443",
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
-            "address": "190.93.246.70",
+            "address": "172.65.203.60",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -881,12 +1035,12 @@
       }
     },
     {
-      "tag": "CF-198.41.216.20:443",
+      "tag": "CF-172.65.171.10:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "198.41.216.20",
+            "address": "172.65.171.10",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -903,12 +1057,12 @@
       }
     },
     {
-      "tag": "CF-162.159.11.226:443",
+      "tag": "CF-172.65.192.131:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "162.159.11.226",
+            "address": "172.65.192.131",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
@@ -925,166 +1079,12 @@
       }
     },
     {
-      "tag": "CF-104.19.168.69:443",
+      "tag": "CF-172.65.236.69:443",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "104.19.168.69",
-            "port": 443,
-            "password": "YOUR_PASSWORD",
-            "level": 1
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "www.cloudflare.com",
-          "allowInsecure": true
-        }
-      }
-    },
-    {
-      "tag": "CF-104.16.121.135:443",
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
-            "address": "104.16.121.135",
-            "port": 443,
-            "password": "YOUR_PASSWORD",
-            "level": 1
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "www.cloudflare.com",
-          "allowInsecure": true
-        }
-      }
-    },
-    {
-      "tag": "CF-104.16.163.14:443",
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
-            "address": "104.16.163.14",
-            "port": 443,
-            "password": "YOUR_PASSWORD",
-            "level": 1
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "www.cloudflare.com",
-          "allowInsecure": true
-        }
-      }
-    },
-    {
-      "tag": "CF-104.16.95.250:443",
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
-            "address": "104.16.95.250",
-            "port": 443,
-            "password": "YOUR_PASSWORD",
-            "level": 1
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "www.cloudflare.com",
-          "allowInsecure": true
-        }
-      }
-    },
-    {
-      "tag": "CF-172.64.155.225:443",
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
-            "address": "172.64.155.225",
-            "port": 443,
-            "password": "YOUR_PASSWORD",
-            "level": 1
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "www.cloudflare.com",
-          "allowInsecure": true
-        }
-      }
-    },
-    {
-      "tag": "CF-172.65.44.245:443",
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
-            "address": "172.65.44.245",
-            "port": 443,
-            "password": "YOUR_PASSWORD",
-            "level": 1
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "www.cloudflare.com",
-          "allowInsecure": true
-        }
-      }
-    },
-    {
-      "tag": "CF-172.65.47.79:443",
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
-            "address": "172.65.47.79",
-            "port": 443,
-            "password": "YOUR_PASSWORD",
-            "level": 1
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "www.cloudflare.com",
-          "allowInsecure": true
-        }
-      }
-    },
-    {
-      "tag": "CF-172.65.40.148:443",
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
-            "address": "172.65.40.148",
+            "address": "172.65.236.69",
             "port": 443,
             "password": "YOUR_PASSWORD",
             "level": 1
